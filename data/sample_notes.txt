@@ -1,0 +1,5 @@
+Title: AI in Healthcare
+1. Introduction to AI in healthcare
+2. Benefits: Diagnosis, Treatment, Patient monitoring
+3. Challenges: Data privacy, Accuracy, Adoption
+4. Future outlook and opportunities
